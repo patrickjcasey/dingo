@@ -15,7 +15,7 @@ dingo-proto = { path = "crates/dingo-proto" }
 
 # external
 criterion = "0.8.2"
-domain = "0.12.1"
+domain = "0.13.1"
 hickory-proto = "0.26.1"
 pcap-parser = "0.17.0"
 rand = "0.10.1"
